@@ -1,0 +1,118 @@
+{
+  "schema": "specialist.opportunity-registry.v1",
+  "stream": "ONCHAIN-INFRASTRUCTURE",
+  "as_of": "2026-12-05",
+  "records": [
+    {
+      "id": "base-fund",
+      "name": "Base Ecosystem Fund",
+      "source_url": "https://www.base.org/ecosystem-fund",
+      "type": "investment",
+      "status": "fund_verified_not_grant",
+      "next_action": "Match a genuine independent Base product and actual usage",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "base-batches",
+      "name": "Base Batches",
+      "source_url": "https://www.base.org/batches/apply",
+      "type": "accelerator",
+      "status": "batch_004_closed",
+      "next_action": "Track next cohort",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "stellar-scf",
+      "name": "Stellar Community Fund",
+      "source_url": "https://communityfund.stellar.org/",
+      "type": "grant",
+      "status": "window_unconfirmed",
+      "next_action": "Validate payment tooling use case",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "xrpl",
+      "name": "XRPL developer funding",
+      "source_url": "https://xrpl.org/community/developer-funding",
+      "type": "grant",
+      "status": "directory_window_unconfirmed",
+      "next_action": "Check active developer pathway",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "chainlink-build",
+      "name": "Chainlink BUILD",
+      "source_url": "https://chain.link/build-program",
+      "type": "partnership",
+      "status": "terms_unconfirmed",
+      "next_action": "Assess actual oracle or interoperability need",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "ethglobal",
+      "name": "ETHGlobal events",
+      "source_url": "https://ethglobal.com/events",
+      "type": "hackathon",
+      "status": "calendar_verified_next_event_unconfirmed",
+      "next_action": "Select event and new-work rules",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "wormhole-job",
+      "name": "Wormhole Labs Full-Stack Blockchain Engineer",
+      "source_url": "https://jobs.ashbyhq.com/wormholelabs/1f13ccfb-be18-46e7-9b9f-52f7f343c4d9",
+      "type": "job",
+      "status": "listing_found_recheck",
+      "next_action": "Prepare integration evidence",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "chainalysis-job",
+      "name": "Chainalysis blockchain protocols engineer",
+      "source_url": "https://jobs.ashbyhq.com/chainalysis-careers/9a38ba4c-7ebb-4906-bade-92da8e7ae993/",
+      "type": "job",
+      "status": "listing_found_recheck",
+      "next_action": "Prepare indexer data quality evidence",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "injective-job",
+      "name": "Injective Labs Protocol Engineer",
+      "source_url": "https://jobs.ashbyhq.com/injective-labs/89f28e80-b867-4125-a53c-de164f8b0cb1",
+      "type": "job",
+      "status": "listing_found_recheck",
+      "next_action": "Verify location and requirements",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    },
+    {
+      "id": "w3f",
+      "name": "Web3 Foundation revised funding strategy",
+      "source_url": "https://web3.foundation/blog/aligning-grants-program-with-polkadot-vision",
+      "type": "ecosystem_watch",
+      "status": "historical_route_changed",
+      "next_action": "Find current calls",
+      "verified_award": null,
+      "received_amount": null,
+      "submission_status": "not_submitted"
+    }
+  ],
+  "notes": "Dated research records, not independently refreshed job/award availability; no inferred customer, revenue or grant award."
+}
