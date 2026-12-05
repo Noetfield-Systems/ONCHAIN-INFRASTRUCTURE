@@ -1,0 +1,33 @@
+{
+  "invoices": [
+    {
+      "id": "i1",
+      "chain": 8453,
+      "asset": "mock-usdc",
+      "recipient": "merchant",
+      "amount": 100
+    }
+  ],
+  "events": [
+    {
+      "invoice": "i1",
+      "chain": 8453,
+      "asset": "mock-usdc",
+      "recipient": "merchant",
+      "amount": 40,
+      "tx": "t1",
+      "log_index": 0,
+      "state": "finalized"
+    },
+    {
+      "invoice": "i1",
+      "chain": 8453,
+      "asset": "mock-usdc",
+      "recipient": "merchant",
+      "amount": 60,
+      "tx": "t2",
+      "log_index": 0,
+      "state": "pending"
+    }
+  ]
+}
