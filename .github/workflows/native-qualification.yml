@@ -1,0 +1,47 @@
+name: Local EVM payment reconciliation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/native-qualification.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install isolated EVM test backend
+        run: python -m pip install "eth-tester==0.13.0b1" "py-evm==0.12.1b1"
+      - name: Observe real local transaction and reconcile
+        run: |
+          python - <<'PY'
+          import json, pathlib, importlib.metadata
+          from eth_tester import EthereumTester, PyEVMBackend
+          from workbench import evaluate
+          chain=EthereumTester(PyEVMBackend())
+          a,b=chain.get_accounts()[:2]
+          tx=chain.send_transaction({"from":a,"to":b,"gas":21000,"value":100})
+          receipt=chain.get_transaction_receipt(tx)
+          observed=chain.get_transaction_by_hash(tx)
+          assert receipt["status"]==1 and observed["value"]==100 and observed["to"].lower()==b.lower()
+          chain_id=chain.backend.chain.chain_id
+          event={"invoice":"lab-1","chain":chain_id,"asset":"native-test-asset","recipient":b,"amount":observed["value"],"tx":tx,"log_index":0,"state":"finalized"}
+          report=evaluate({"invoices":[{"id":"lab-1","chain":chain_id,"asset":"native-test-asset","recipient":b,"amount":100}],"events":[event,event]})
+          assert report["invoices"][0]["status"]=="exact_candidate" and report["duplicate_deliveries"]==1
+          pathlib.Path("native-receipt.json").write_text(json.dumps({"mode":"isolated PyEVM; native asset, simulated finality label, no real funds","backend":importlib.metadata.version("py-evm"),"transaction":tx,"block":receipt["block_number"],"report":report},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-qualification-receipt
+          path: |
+            native-receipt.*
+            upstream-download.sha256
+            upstream-image.json
