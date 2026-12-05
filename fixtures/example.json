@@ -1,0 +1,23 @@
+{
+  "orders": [
+    {
+      "id": "o1",
+      "chain": 8453,
+      "asset": "token-a",
+      "recipient": "merchant",
+      "amount": 1000000
+    }
+  ],
+  "receipts": [
+    {
+      "order": "o1",
+      "chain": 8453,
+      "asset": "token-a",
+      "recipient": "merchant",
+      "amount": 1000000,
+      "tx": "tx1",
+      "log_index": 0,
+      "finalized": true
+    }
+  ]
+}

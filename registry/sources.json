@@ -1,0 +1,78 @@
+{
+  "schema": "specialist.source-registry.v1",
+  "stream": "ONCHAIN-INFRASTRUCTURE",
+  "as_of": "2026-12-05",
+  "sources": [
+    {
+      "name": "Circle developer docs",
+      "url": "https://developers.circle.com/",
+      "kind": "integration reference",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "Coinbase developer platform",
+      "url": "https://docs.cdp.coinbase.com/",
+      "kind": "integration reference",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "Chainlink BUILD",
+      "url": "https://chain.link/build-program",
+      "kind": "partner program; eligibility recheck",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "Base Ecosystem Fund",
+      "url": "https://www.base.org/ecosystem-fund",
+      "kind": "investment; not grant",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "Stellar Community Fund",
+      "url": "https://communityfund.stellar.org/",
+      "kind": "funding; verify intake",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    },
+    {
+      "name": "ERC-20",
+      "url": "https://eips.ethereum.org/EIPS/eip-20",
+      "kind": "standard",
+      "as_of": "2026-12-05",
+      "status": "research_reference_recheck_before_action",
+      "received_usd": null
+    }
+  ],
+  "commercial": {
+    "buyer": "Fintech software, payment platforms, issuer tooling and enterprise integration teams",
+    "offer_hypothesis": "Fixed-scope wallet/payment integration and reconciliation engineering; paid milestones around actual buyer backlog.",
+    "status": "unqualified",
+    "collected_usd": null
+  },
+  "workstreams": [
+    {
+      "id": "W01",
+      "objective": "Qualify a concrete payment or reconciliation integration with a decision maker and budget.",
+      "status": "proposed_not_dispatched"
+    },
+    {
+      "id": "W02",
+      "objective": "Extend receipt matching to finality/reorg-aware provider adapters with contract and recipient validation.",
+      "status": "proposed_not_dispatched"
+    },
+    {
+      "id": "W03",
+      "objective": "Run isolated provider sandbox tests; verify exact invoice, receipt, settlement and independent payee reconciliation.",
+      "status": "proposed_not_dispatched"
+    }
+  ]
+}
