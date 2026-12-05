@@ -1,0 +1,14 @@
+{
+  "schema": "specialist.evidence.v2",
+  "as_of": "2026-12-05",
+  "native": {
+    "title": "Native local EVM reconciliation",
+    "scope": "A real local-chain native-asset transfer was observed and reconciled with duplicate delivery handling.",
+    "source_sha": "8cccc262a9b023068c0365dc21e798d2756bc8ef",
+    "run_id": "47510854843",
+    "run_url": "https://github.com/Noetfield-Systems/ONCHAIN-INFRASTRUCTURE/actions/runs/47510854843",
+    "conclusion": "success",
+    "production_qualified": false
+  },
+  "limitations": "Bounded local qualification; competitor parity, live deployment, customer acceptance and revenue not established."
+}
