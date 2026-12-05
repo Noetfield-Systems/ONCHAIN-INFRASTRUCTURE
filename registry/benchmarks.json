@@ -1,0 +1,40 @@
+{
+  "schema": "specialist.benchmark.v2",
+  "as_of": "2026-12-05",
+  "references": [
+    {
+      "name": "Circle",
+      "url": "https://developers.circle.com/",
+      "capability": "Provider-native payment and stablecoin interfaces",
+      "measured_parity": null
+    },
+    {
+      "name": "Bridge",
+      "url": "https://docs.bridge.xyz/",
+      "capability": "Transfer integration benchmark",
+      "measured_parity": null
+    },
+    {
+      "name": "Fireblocks",
+      "url": "https://developers.fireblocks.com/",
+      "capability": "Custody/provider integration, not replace provider",
+      "measured_parity": null
+    },
+    {
+      "name": "Coinbase",
+      "url": "https://docs.cdp.coinbase.com/",
+      "capability": "Developer APIs",
+      "measured_parity": null
+    },
+    {
+      "name": "ERC-20",
+      "url": "https://eips.ethereum.org/EIPS/eip-20",
+      "capability": "Asset transfer semantics",
+      "measured_parity": null
+    }
+  ],
+  "acceptance_metrics": "Unmatched, partial, overpaid, ambiguous, orphaned events; duplicate delivery handling; reconciliation latency; independently confirmed settlement.",
+  "icp": "Fintech platform lead with reconciliation exceptions; payment provider integrator; issuer platform with ledger mismatch. Prefer buyer-controlled sandbox and known transaction volume; no custody.",
+  "offer_hypothesis": "Paid payment reconciliation integration sprint, proposed US$4,900; follow-on monitoring by contracted scope. No transaction-volume fee assumed.",
+  "upstream_acceptance": "not_run"
+}
